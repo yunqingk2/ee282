@@ -1,0 +1,21 @@
+ISO-1 hifiasm primary contigs
+# compleasm version is: 0.2.10
+# The lineage dataset is: diptera_odb10 (Creation date: 2024-01-08, number of genomes: 56, number of BUSCOs: 3285)
+## lineage: diptera_odb10
+S:99.73%, 3276
+D:0.27%, 9
+F:0.00%, 0
+I:0.00%, 0
+M:0.00%, 0
+N:3285
+
+FlyBase scaffolds
+# compleasm version is: 0.2.10
+# The lineage dataset is: diptera_odb10 (Creation date: 2024-01-08, number of genomes: 56, number of BUSCOs: 3285)
+## lineage: diptera_odb10
+S:99.70%, 3275
+D:0.30%, 10
+F:0.00%, 0
+I:0.00%, 0
+M:0.00%, 0
+N:3285
